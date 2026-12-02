@@ -346,7 +346,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2017-2018 Session",
   "sponsors": [
@@ -1247,7 +1247,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "86th Legislature Regular Session",
   "sponsors": [
@@ -1314,11 +1314,14 @@
     "biopsy_covered": false,
     "evidence": [
      "a diagnostic mammogram when medically necessary, as determined by a physician licensed to practice medicine in all its branches, advanced practice registered nurse, or physician assistant.",
-     "shall not impose a deductible, coinsurance, copayment, or any other cost-sharing requirement on the coverage provided; except that this sentence does not apply to coverage of diagnostic mammograms to the extent such coverage would disqualify a high-deductible health plan from eligibility for a health savings account",
-     "including an abnormality seen or suspected on a screening mammogram or a subjective or objective abnormality otherwise detected in the breast."
+     "A policy subject to this subsection shall not impose a deductible, coinsurance, copayment, or any other cost-sharing requirement on the coverage provided",
+     "except that this sentence does not apply to coverage of diagnostic mammograms to the extent such coverage would disqualify a high-deductible health plan from eligibility for a health savings account",
+     "\"Diagnostic mammography\" means a method of screening that is designed to evaluate an abnormality in a breast, including an abnormality seen or suspected on a screening mammogram"
     ],
     "modalities": [
-     "diagnostic mammography"
+     "diagnostic mammography",
+     "ultrasound",
+     "MRI"
     ],
     "prior_auth_prohibited": false,
     "reason": "Insurance Code s.356g and HMO Act s.4-6.1 require coverage of diagnostic mammograms (evaluating abnormalities seen or suspected on a screening mammogram) with no cost-sharing; cost-sharing exception applies only as needed to preserve HSA eligibility of high-deductible health plans. Reaches state-regulated commercial plans.",
@@ -2335,7 +2338,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "101st General Assembly",
   "sponsors": [
@@ -2586,7 +2589,7 @@
   "state": "IL",
   "status": "enacted",
   "status_date": "2019-08-26",
-  "summary": "IL SB0162 (P.A. 101-0580) adds coverage of medically necessary diagnostic mammograms, defined to include evaluation of abnormalities seen or suspected on screening, with no deductible, coinsurance, copayment or other cost-sharing (HSA-HDHP exception), in the Insurance Code, HMO Act, Medicaid, and county/municipal self-insured plans. It does not address lung cancer screening.",
+  "summary": "Illinois SB0162 (P.A. 101-0580) amends the County and Municipal Codes (self-insured plans), the Insurance Code, the HMO Act and the Public Aid Code to require coverage of diagnostic mammograms when medically necessary with no cost-sharing (HSA-eligibility exception). It does not address lung cancer screening.",
   "text_url": "https://www.ilga.gov/legislation/publicacts/101/101-0580.htm",
   "title": "INSURANCE-DIAGNOSTIC MAMMOGRAM"
  },
@@ -2990,7 +2993,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2019 Regular Session",
   "sponsors": [
@@ -3688,7 +3691,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2019 Regular Session",
   "sponsors": [
@@ -4053,7 +4056,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "93rd General Assembly (2021 Regular)",
   "sponsors": [
@@ -4211,13 +4214,13 @@
    "breast": {
     "biopsy_covered": false,
     "evidence": [
-     "The Illinois Department shall authorize the provision of, and shall authorize payment for, screening by low-dose mammography",
      "(F) A diagnostic mammogram when medically necessary, as determined by a physician licensed to practice medicine in all its branches, advanced practice registered nurse, or physician assistant.",
-     "The Department shall not impose a deductible, coinsurance, copayment, or any other cost-sharing requirement on the coverage provided under this paragraph",
-     "\"Diagnostic mammography\" means a method of screening that is designed to evaluate an abnormality in a breast, including an abnormality seen or suspected on a screening mammogram"
+     "The Department shall not impose a deductible, coinsurance, copayment, or any other cost-sharing requirement on the coverage provided under this paragraph; except that this sentence does not apply to coverage of diagnostic mammograms to the extent such coverage would disqualify a high-deductible health plan from eligibility for a health savings account"
     ],
     "modalities": [
-     "diagnostic mammography"
+     "diagnostic mammography",
+     "ultrasound",
+     "MRI"
     ],
     "prior_auth_prohibited": false,
     "reason": "The Medicaid section requires authorizing payment for diagnostic mammograms, defined as evaluating an abnormality seen or suspected on a screening mammogram, and bars all cost-sharing. The only exception is the HSA-eligibility carve-out for high-deductible plans. It applies only to the Medicaid program (public_program_only). The excerpt has no markup showing whether SB2294 amends this language or merely restates existing law, so it is flagged for human review.",
@@ -4865,7 +4868,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "partial",
   "session": "102nd General Assembly",
   "sponsors": [
@@ -4904,7 +4907,7 @@
   "state": "IL",
   "status": "enacted",
   "status_date": "2021-07-06",
-  "summary": "The excerpt is Illinois Public Aid Code (Medicaid) text. It requires payment for diagnostic mammograms with no cost-sharing, apart from an HSA/HDHP carve-out. It reaches only the Medicaid program, and the excerpt does not show whether this bill changes the provision or merely reprints existing law. No lung screening content appears.",
+  "summary": "The excerpt is the Medicaid (Public Aid Code) mammography section. It requires diagnostic mammograms without cost-sharing, but only for Medicaid enrollees. The excerpt does not show whether the bill changes this language or only reprints existing law. It contains nothing on lung cancer screening or follow-up.",
   "text_url": "https://www.ilga.gov/legislation/publicacts/102/102-0043.htm",
   "title": "INS-WELLNESS MANDATE/NAVIGATOR"
  },
@@ -5597,7 +5600,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "87th Legislature Regular Session",
   "sponsors": [
@@ -6323,7 +6326,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2022 Regular Session",
   "sponsors": [
@@ -6964,7 +6967,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2021-2022 Session",
   "sponsors": [
@@ -7353,7 +7356,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2021-2022 Session",
   "sponsors": [
@@ -7752,7 +7755,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2022 General Assembly",
   "sponsors": [
@@ -8546,7 +8549,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023 Regular Session",
   "sponsors": [
@@ -8740,7 +8743,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023 Regular Session",
   "sponsors": [
@@ -9255,7 +9258,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023-2024 Regular Session",
   "sponsors": [
@@ -9508,7 +9511,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "152nd General Assembly",
   "sponsors": [
@@ -9872,7 +9875,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023 Regular Session",
   "sponsors": [
@@ -10349,7 +10352,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "113th General Assembly",
   "sponsors": [
@@ -10645,7 +10648,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "113th General Assembly",
   "sponsors": [
@@ -10931,7 +10934,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023 Regular Session",
   "sponsors": [
@@ -11373,7 +11376,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023-2024 Session",
   "sponsors": [
@@ -11729,7 +11732,7 @@
    "breast",
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023 Regular Session",
   "sponsors": [
@@ -12081,7 +12084,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023-2024 Regular Session",
   "sponsors": [
@@ -12136,7 +12139,10 @@
      "to screen for breast cancer when there is no abnormality seen or suspected in the breast",
      "to prevent the application of deductible, copayment or coinsurance provisions contained in the policy or plan for breast imaging in excess of the minimum coverage required"
     ],
-    "modalities": [],
+    "modalities": [
+     "MRI",
+     "ultrasound"
+    ],
     "prior_auth_prohibited": false,
     "reason": "The bill mandates coverage of 'all costs' for supplemental breast screening, which is defined as screening 'when there is no abnormality seen or suspected', so it is supplemental screening and not clearly follow-up imaging. It strikes the word 'Diagnostic' from the section heading and does not expressly cover diagnostic breast examinations without cost-sharing; cost-sharing still applies to imaging beyond the minimum coverage. Sent for human review because the 'all costs' language could be read broadly, but under the guidance supplemental-only screening is uncertain.",
     "verdict": "uncertain"
@@ -12423,7 +12429,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023-2024 Regular Session",
   "sponsors": [
@@ -12630,7 +12636,7 @@
   "state": "PA",
   "status": "enacted",
   "status_date": "2023-05-01",
-  "summary": "PA SB8 amends Section 632 of the Insurance Company Law to require coverage of breast imaging, specifically one supplemental breast screening per year (MRI or ultrasound) for high-risk or dense-breast women, with 'all costs' covered, and adds BRCA genetic counseling/testing coverage. The supplemental screening is defined as examination when no abnormality is seen or suspected. The bill removes the existing 'diagnostic' wording from the heading and does not address diagnostic follow-up imaging. It does not address lung.",
+  "summary": "PA SB8 mandates coverage for supplemental breast screening (MRI or ultrasound) for women at increased risk with no abnormality seen or suspected, and adds BRCA genetic counseling and testing. It does not address diagnostic or follow-up imaging after an abnormal finding, so breast is excluded. The bill contains no lung cancer screening or follow-up provisions, so lung is excluded.",
   "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2023/0/SB0008/PN0290",
   "title": "In casualty insurance, further providing for coverage for mammographic examinations and diagnostic breast imaging and providing for coverage for BRCA-related genetic counseling and genetic testing."
  },
@@ -13162,7 +13168,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023 Regular Session",
   "sponsors": [
@@ -13545,7 +13551,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023 Legislative Measures",
   "sponsors": [
@@ -13902,7 +13908,7 @@
    "breast",
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023 Regular Session",
   "sponsors": [
@@ -14200,7 +14206,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "82nd Legislature (2023)",
   "sponsors": [
@@ -14899,7 +14905,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "33rd Legislature",
   "sponsors": [
@@ -15195,7 +15201,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "131st Legislature",
   "sponsors": [
@@ -15457,7 +15463,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2024 Regular Session",
   "sponsors": [
@@ -15799,7 +15805,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2023-2024 Session",
   "sponsors": [
@@ -16214,7 +16220,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2024 Regular Session",
   "sponsors": [
@@ -16306,7 +16312,9 @@
     ],
     "modalities": [
      "MRI",
-     "ultrasound"
+     "ultrasound",
+     "contrast-enhanced mammography",
+     "diagnostic mammography"
     ],
     "prior_auth_prohibited": false,
     "reason": "New clause (viii) requires coverage of additional diagnostic breast examinations for an abnormality seen or suspected from screening, and subsection (2)(a) prohibits deductible, coinsurance, copayment or other cost-sharing for such services. The HSA-eligibility exception applies only as needed to keep a high-deductible plan HSA-eligible and does not defeat inclusion. The retained carve-out permitting deductible/copay for diagnostic MRI based solely on dense breast tissue concerns supplemental screening MRI, not follow-up of an abnormality.",
@@ -16396,7 +16404,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "108th Legislature",
   "sponsors": [
@@ -16411,7 +16419,7 @@
   "state": "NE",
   "status": "died",
   "status_date": "2024-04-18",
-  "summary": "LB1353 amends Nebraska's mammography coverage statute (44-785) to add a new clause (viii) requiring coverage of additional diagnostic breast examinations for a woman with an abnormality seen or suspected from screening, and it defines 'diagnostic breast examination'. Subsection (2) prohibits deductibles, coinsurance, copayments and other cost-sharing for the services under the section, with an HSA-eligibility exception. The bill does not address lung cancer screening.",
+  "summary": "LB1353 amends Neb. Rev. Stat. 44-785 to add coverage of additional diagnostic breast examinations after an abnormality is seen or suspected on screening, and the section bars cost-sharing for these services. It does not address lung cancer screening.",
   "text_url": "https://nebraskalegislature.gov/FloorDocs/108/PDF/Intro/LB1353.pdf",
   "title": "Change provisions relating to insurance coverage for screening mammography and breast examinations"
  },
@@ -16634,7 +16642,7 @@
    "breast",
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "enhancement",
   "session": "2024 Regular Session",
   "sponsors": [
@@ -16752,14 +16760,16 @@
    "breast": {
     "biopsy_covered": false,
     "evidence": [
-     "shall provide coverage for supplemental breast examinations and diagnostic breast examinations.",
+     "a policy, contract, or plan providing for third-party payment or prepayment of health or medical expenses shall provide coverage for supplemental breast examinations and diagnostic breast examinations.",
      "Coverage required under this section shall not be less favorable than coverage a health carrier offers for screening mammograms.",
-     "To evaluate an abnormality seen or suspected during a screening examination for breast cancer."
+     "To evaluate an abnormality seen or suspected during a screening examination for breast cancer.",
+     "may include a diagnostic mammogram, breast magnetic resonance imaging, breast ultrasound, or other breast imaging"
     ],
     "modalities": [
      "diagnostic mammography",
      "ultrasound",
-     "MRI"
+     "MRI",
+     "contrast-enhanced mammography"
     ],
     "prior_auth_prohibited": false,
     "reason": "The bill requires coverage of diagnostic breast examinations, which evaluate an abnormality seen or suspected on screening. It uses parity language: coverage must be no less favorable than for screening mammograms. It has no explicit cost-sharing ban, so the cost-sharing prohibition comes only through that parity clause. The mandate reaches state-regulated commercial plans and public-employee plans.",
@@ -16957,7 +16967,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "90th General Assembly",
   "sponsors": [
@@ -16972,7 +16982,7 @@
   "state": "IA",
   "status": "enacted",
   "status_date": "2024-05-01",
-  "summary": "Iowa HF2489 adds Iowa Code 514C.4A, which requires commercial and public-employee plans to cover supplemental and diagnostic breast examinations. Coverage must be no less favorable than coverage for screening mammograms. The bill does not address lung cancer.",
+  "summary": "Iowa HF2489 adds section 514C.4A, which requires commercial and public-employee plans to cover supplemental and diagnostic breast examinations. Coverage must be no less favorable than that offered for screening mammograms, which is parity language. It does not address lung cancer screening.",
   "text_url": "https://www.legis.iowa.gov/docs/publications/LGE/90/attachments/HF2489.html",
   "title": "A bill for an act relating to insurance coverage for supplemental and diagnostic breast examinations. (Formerly HF 71.) Effective date: 07/01/2024."
  },
@@ -17190,7 +17200,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2024 Regular Session",
   "sponsors": [
@@ -17492,7 +17502,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "enhancement",
   "session": "2024 Regular Session",
   "sponsors": [
@@ -17932,7 +17942,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "193rd General Court",
   "sponsors": [
@@ -18235,7 +18245,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "126th General Assembly",
   "sponsors": [
@@ -18778,7 +18788,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025 Regular Session",
   "sponsors": [
@@ -19200,7 +19210,7 @@
   "organs": [
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 General Assembly",
   "sponsors": [
@@ -19664,7 +19674,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "partial",
   "session": "2025 Regular Session",
   "sponsors": [
@@ -19690,10 +19700,8 @@
    "breast": {
     "biopsy_covered": false,
     "evidence": [
-     "\"Diagnostic breast examination\" means a medically necessary and appropriate examination of the breast, including an examination using contrast-enhanced mammography, diagnostic mammography, breast magnetic resonance imaging, and breast ultrasound, to evaluate an abnormality seen or suspected from a mammogram examination or detected by another means of examination.",
-     "the health insurance benefits coverage provided by the board may not impose a deductible, copayment, coinsurance, or other cost-sharing requirement that causes out-of-pocket costs for a diagnostic breast examination or a supplemental breast examination",
-     "the public employees retirement system shall prepare and submit for introduction a bill to the seventieth legislative assembly to repeal the expiration date for this Act and to extend the cost-sharing restriction for a diagnostic breast examination or a supplemental breast examination to all group and individual health insurance policies",
-     "If application of subsection 2 would result in the ineligibility of a health benefit plan that is a qualified high-deductible health plan to qualify as a health savings account under section 223 of the Internal Revenue Code"
+     "\"Diagnostic breast examination\" means a medically necessary and appropriate examination of the breast, including an examination using contrast-enhanced mammography, diagnostic mammography, breast magnetic resonance imaging, and breast ultrasound, to evaluate an abnormality seen or suspected from a mammogram examination",
+     "the health insurance benefits coverage provided by the board may not impose a deductible, copayment, coinsurance, or other cost-sharing requirement that causes out-of-pocket costs for a diagnostic breast examination or a supplemental breast examination"
     ],
     "modalities": [
      "diagnostic mammography",
@@ -19702,8 +19710,8 @@
      "contrast-enhanced mammography"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill prohibits all cost-sharing for diagnostic breast examinations (follow-up imaging to evaluate an abnormality seen or suspected from a mammogram), which would qualify. However, it applies only to the state public employees retirement system plan (chapter 54-52.1), with no mandate on commercial health plans, and it expires June 30, 2027. Coverage is implied by the cost-sharing ban rather than stated as an explicit 'shall cover' mandate. Per the screening rules, a state-employee-plan-only bill is sent to a human reviewer. The HSA-eligibility exception for high-deductible plans does not defeat inclusion.",
-    "verdict": "uncertain"
+    "reason": "The bill defines diagnostic breast examination as imaging to evaluate an abnormality seen or suspected from a mammogram, and the PERS health benefits coverage may not impose any deductible, copayment, coinsurance or other cost-sharing for it. The mandate applies only to the public-employee plan (chapter 54-52.1), so it is a partial mandate with public_program_only scope. It has an HSA-eligibility high-deductible health plan exception and expires June 30, 2027. The coverage requirement is framed as a cost-sharing prohibition on the covered benefit rather than a standalone 'shall cover' clause.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
@@ -19897,7 +19905,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "partial",
   "session": "69th Legislative Assembly",
   "sponsors": [
@@ -19956,7 +19964,7 @@
   "state": "ND",
   "status": "died",
   "status_date": "2025-02-25",
-  "summary": "ND HB1283 bars cost-sharing for diagnostic and supplemental breast examinations, but only in the state public employees retirement system (PERS) health plan (chapter 54-52.1), through June 30, 2027. It does not mention lung cancer screening or follow-up.",
+  "summary": "ND HB1283 adds a section to chapter 54-52.1 (the public employees retirement system health plan) that bars deductibles, copayments, coinsurance and other cost-sharing for diagnostic breast examinations (contrast-enhanced mammography, diagnostic mammography, MRI, ultrasound) and for supplemental breast examinations. It includes an HSA-eligibility exception and expires June 30, 2027. It does not address lung cancer screening.",
   "text_url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0075-02000.pdf",
   "title": "Diagnostic breast examination and supplemental breast examination cost-sharing restrictions; to provide for a report to the legislative assembly; to provide for application; and to provide an expiration date."
  },
@@ -20150,7 +20158,7 @@
   "organs": [
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 General Assembly",
   "sponsors": [
@@ -20700,7 +20708,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025 Regular Session",
   "sponsors": [
@@ -20961,7 +20969,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025 Regular Session",
   "sponsors": [
@@ -21524,7 +21532,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025 Regular Session",
   "sponsors": [
@@ -21710,7 +21718,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025 General Session",
   "sponsors": [
@@ -21736,10 +21744,15 @@
    "breast": {
     "biopsy_covered": false,
     "evidence": [
-     "A healthcare insurer shall ensure that an individual's cost-sharing requirement under a health benefit plan that is applicable to a provides coverage for diagnostic breast examination for breast cancer",
-     "examinations for breast cancer, and supplemental breast examinations shall not impose any cost-sharing requirements."
+     "A healthcare insurer that provides coverage for diagnostic breast examinations for breast cancer, examinations for breast cancer, and supplemental breast examinations shall not impose any cost-sharing requirements.",
+     "\"Supplemental breast examination\" includes without limitation: (i) An examination using contrast-enhanced mammography; (ii) Breast magnetic resonance imaging; (iii) Breast ultrasound; or (iv) Molecular breast imaging."
     ],
-    "modalities": [],
+    "modalities": [
+     "contrast-enhanced mammography",
+     "MRI",
+     "ultrasound",
+     "molecular breast imaging"
+    ],
     "prior_auth_prohibited": false,
     "reason": "Section 2 replaces the parity standard with an outright ban on cost-sharing for diagnostic breast examinations. The wording is conditional: it applies to an insurer that 'provides coverage' and has no standalone 'shall cover' clause. Diagnostic breast examinations evaluate an abnormality, so they count as follow-up imaging. The amended text names no diagnostic modalities, because the earlier reference to breast MRI is struck. The modalities in the new supplemental definition are screening, so none are listed.",
     "verdict": "include"
@@ -21972,7 +21985,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "95th General Assembly (2025 Regular)",
   "sponsors": [
@@ -21995,7 +22008,7 @@
   "state": "AR",
   "status": "enacted",
   "status_date": "2025-04-14",
-  "summary": "AR SB123 amends Ark. Code 23-79-140(e)(3) so that a healthcare insurer that provides coverage for diagnostic breast examinations, and for supplemental breast examinations, may not impose any cost-sharing. It does not address lung cancer.",
+  "summary": "AR SB123 (Act 553 of 2025) amends the Arkansas mammogram and breast ultrasound coverage law. It adds a definition of supplemental breast examination and replaces the parity cost-sharing rule with a flat ban on cost-sharing for diagnostic, other breast cancer, and supplemental breast examinations. It does not address lung cancer.",
   "text_url": "https://arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=553.pdf&ddBienniumSession=2025%2F2025R",
   "title": "To Amend The Law Concerning Coverage For Mammograms And Breast Ultrasounds."
  },
@@ -22007,20 +22020,19 @@
     "biopsy_covered": false,
     "evidence": [
      "Cost-sharing requirements imposed for coverage required under this section shall not be less favorable than cost-sharing requirements imposed by a health carrier for screening mammograms.",
-     "relating to cost-sharing requirements for supplemental and diagnostic breast examinations",
      "shall not impose cost-sharing requirements for required coverage of supplemental and diagnostic breast examinations that is less favorable than cost-sharing requirements imposed for screening mammograms."
     ],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "This is parity language: cost-sharing for supplemental and diagnostic breast examinations must be 'not less favorable' than for screening mammograms, without itself naming a prohibition on cost-sharing. The study treated the Texas parity law as qualifying, so a reviewer should decide. The coverage mandate itself sits in existing Code 514C.4A, which is not in the supplied text, and the bill does not name modalities.",
-    "verdict": "uncertain"
+    "reason": "Parity language: the bill requires cost-sharing for the section's required supplemental and diagnostic breast examination coverage to be no less favorable than for screening mammograms. It also adds a definition of cost-sharing to the existing coverage mandate in 514C.4A, which applies to commercial plans. Standalone coverage language is not in this text because it exists in current law, but the bill adds the cost-sharing parity restriction.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill addresses only breast examinations and says nothing about lung cancer screening or follow-up.",
+    "reason": "The bill concerns only breast examinations and does not mention lung cancer screening or follow-up.",
     "verdict": "exclude"
    }
   },
@@ -22126,7 +22138,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "91st General Assembly",
   "sponsors": [
@@ -22141,7 +22153,7 @@
   "state": "IA",
   "status": "died",
   "status_date": "2025-01-29",
-  "summary": "Iowa HSB100 amends Code 514C.4A to add a definition of cost-sharing and a requirement that cost-sharing for coverage required under that section (supplemental and diagnostic breast examinations) be no less favorable than cost-sharing for screening mammograms. It does not address lung cancer screening.",
+  "summary": "Iowa HSB100 amends Iowa Code 514C.4A (existing mandated coverage for supplemental and diagnostic breast examinations) to add a cost-sharing definition and require that cost-sharing for coverage under that section be no less favorable than that for screening mammograms. It does not address lung cancer.",
   "text_url": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/HSB100.html",
   "title": "A bill for an act relating to cost-sharing requirements for supplemental and diagnostic breast examinations.(See HF 318.)"
  },
@@ -22337,7 +22349,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "95th General Assembly (2025 Regular)",
   "sponsors": [
@@ -22607,7 +22619,7 @@
   "organs": [
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "95th General Assembly (2025 Regular)",
   "sponsors": [
@@ -22720,7 +22732,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -22966,7 +22978,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -22993,20 +23005,20 @@
     "biopsy_covered": false,
     "evidence": [
      "Cost-sharing requirements imposed for coverage required under this section shall not be less favorable than cost-sharing requirements imposed by a health carrier for screening mammograms.",
-     "subparagraph (1) shall apply only after the covered person satisfies the covered person’s minimum deductible, except for items or services determined to be preventive care under section 223(2)(2)(C) of the Internal Revenue Code.",
-     "An Act relating to cost-sharing requirements for supplemental and diagnostic breast examinations."
+     "An Act relating to cost-sharing requirements for supplemental and diagnostic breast examinations.",
+     "subparagraph (1) shall apply only after the covered person satisfies the covered person’s minimum deductible, except for items or services determined to be preventive care under section 223(2)(2)(C) of the Internal Revenue Code."
     ],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "This is parity language (the study treated the Texas parity law as qualifying). Cost-sharing for the required supplemental and diagnostic breast examinations must be 'not less favorable than' cost-sharing for screening mammograms, but the text does not itself prohibit cost-sharing. The excerpt does not reproduce the underlying 514C.4A coverage mandate, so the title is the only indication that diagnostic examinations are covered. A high-deductible health plan (HDHP) clause applies the parity requirement only after the minimum deductible is met, except for items that qualify as preventive care under IRC 223(c)(2)(C). A reviewer should check whether 514C.4A covers diagnostic exams and whether screening mammograms carry no cost-sharing.",
-    "verdict": "uncertain"
+    "reason": "This is parity language. Cost-sharing for coverage required under 514C.4A (supplemental and diagnostic breast examinations, per the title) may be no less favorable than for screening mammograms, which are typically no-cost. The bill does not reprint the underlying coverage text, so the diagnostic coverage is inferred from the title and section reference. For high-deductible health plans, parity applies only after the minimum deductible is met, except for items determined to be preventive care under IRC 223(c)(2)(C). This is an HSA-eligibility exception and does not defeat inclusion.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill addresses only breast examinations and does not mention lung cancer screening or follow-up.",
+    "reason": "The bill concerns only breast examinations and says nothing about lung cancer screening or follow-up.",
     "verdict": "exclude"
    }
   },
@@ -23157,7 +23169,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "91st General Assembly",
   "sponsors": [
@@ -23172,7 +23184,7 @@
   "state": "IA",
   "status": "died",
   "status_date": "2025-02-20",
-  "summary": "Iowa HF318 amends Iowa Code 514C.4A to require that cost-sharing for the coverage required under that section be no less favorable than cost-sharing for screening mammograms. The text never names zero cost-sharing, so this is parity language and goes to a reviewer. Lung cancer is not addressed.",
+  "summary": "Iowa HF318 adds a cost-sharing parity requirement to Iowa Code 514C.4A, which covers supplemental and diagnostic breast examinations. It does not address lung cancer.",
   "text_url": "https://www.legis.iowa.gov/docs/publications/LGR/91/attachments/HF318.html",
   "title": "A bill for an act relating to cost-sharing requirements for supplemental and diagnostic breast examinations. (Formerly HSB 100.)"
  },
@@ -23424,7 +23436,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Session",
   "sponsors": [
@@ -23597,7 +23609,11 @@
      "Coverage shall also be provided, upon the recommendation of a physician, for follow-up diagnostic testing for the detection of breast cancer, including breast biopsies, in the event that a physician determines that a covered person has had an abnormal mammogram.",
      "Such follow-up diagnostic testing shall not be subject to annual deductibles or coinsurance."
     ],
-    "modalities": [],
+    "modalities": [
+     "diagnostic mammography",
+     "ultrasound",
+     "MRI"
+    ],
     "prior_auth_prohibited": false,
     "reason": "The bill adds a standalone mandate that coverage 'shall also be provided' for follow-up diagnostic testing, including breast biopsies, after an abnormal mammogram, and states this testing is not subject to annual deductibles or coinsurance. It applies to individual, group and nonprofit/HMO-type contracts regulated under the NY Insurance Law (sections 3216, 3221, 4303). Copayments are not named, only deductibles and coinsurance. No modality is named in the follow-up clause itself.",
     "verdict": "include"
@@ -23650,7 +23666,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 General Assembly",
   "sponsors": [
@@ -23673,7 +23689,7 @@
   "state": "NY",
   "status": "died",
   "status_date": "2025-03-05",
-  "summary": "NY S06151 lowers mammography ages and adds a new subparagraph requiring coverage of follow-up diagnostic testing, including breast biopsies, after an abnormal mammogram, with no annual deductibles or coinsurance. It does not address lung cancer.",
+  "summary": "NY S06151 requires commercial plans to cover follow-up diagnostic testing, including breast biopsies, after an abnormal mammogram, with no annual deductibles or coinsurance. It does not address lung cancer.",
   "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S06151&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S06151",
   "title": "Relates to coverage for the detection of breast cancer; lowers the age of eligibility for an annual mammogram from 40 to 30 years old; requires coverage for follow-up treatment including biopsies."
  },
@@ -23811,7 +23827,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "partial",
   "session": "94th Legislature 2025-2026",
   "sponsors": [
@@ -24322,7 +24338,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "enhancement",
   "session": "34th Legislature",
   "sponsors": [
@@ -24468,7 +24484,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "enhancement",
   "session": "34th Legislature",
   "sponsors": [
@@ -24572,7 +24588,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Session",
   "sponsors": [
@@ -24765,7 +24781,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "partial",
   "session": "94th Legislature 2025-2026",
   "sponsors": [
@@ -24795,26 +24811,25 @@
    "breast": {
     "biopsy_covered": false,
     "evidence": [
-     "'Diagnostic breast examination' means a medically necessary and clinically appropriate examination of the breast, including such examination using breast MRI, breast ultrasound, or mammogram, that is: (A) Used to evaluate an abnormality seen or suspected from a screening examination for breast cancer",
      "A health benefit policy that provides coverage for diagnostic breast examinations for breast cancer shall include provisions that ensure that the cost-sharing requirements applicable to diagnostic breast examinations and supplemental breast screening examinations are no less favorable than the cost-sharing requirements applicable to screening mammography for breast cancer.",
-     "If under federal law application of subsection (b) of this Code section would result in Health Savings Account ineligibility under Section 223 of the Internal Revenue Code, such cost-sharing requirement shall apply only for Health Savings Account qualified High Deductible Health Plans",
-     "such determination shall not be disputed through utilization review or any other procedure by an insurer for purposes of denying insurance coverage for such examinee."
+     "such determination shall not be disputed through utilization review or any other procedure by an insurer for purposes of denying insurance coverage for such examinee.",
+     "'Diagnostic breast examination' means a medically necessary and clinically appropriate examination of the breast, including such examination using breast MRI, breast ultrasound, or mammogram"
     ],
     "modalities": [
      "diagnostic mammography",
      "ultrasound",
      "MRI"
     ],
-    "prior_auth_prohibited": false,
-    "reason": "This is parity language (the study treated the Texas parity law as qualifying), so a reviewer must decide. Subsection (b) requires cost-sharing for diagnostic breast examinations to be 'no less favorable than' that for screening mammography, but it does not itself prohibit cost-sharing. It applies only to policies that already cover diagnostic breast examinations, so it does not clearly mandate coverage. An HSA/HDHP exception in (d) limits the parity requirement. Subsection (c) bars insurer utilization-review disputes over a physician's determination that breast ultrasound is medically necessary for dense breast tissue, but it does not explicitly prohibit prior authorization.",
-    "verdict": "uncertain"
+    "prior_auth_prohibited": true,
+    "reason": "Subsection (b) is parity and conditional wording: where a policy covers diagnostic breast examinations, their cost-sharing must be no less favorable than for screening mammography. The bill's actual amendment is subsection (c), which bars insurers from disputing a physician's medical-necessity determination for a breast ultrasound through utilization review. That strengthens the existing follow-up imaging mandate. The HSA-eligibility exception in (d) does not defeat inclusion.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill addresses only breast examinations and says nothing about lung cancer screening or follow-up imaging.",
+    "reason": "The bill concerns only breast imaging and does not mention lung cancer screening or follow-up.",
     "verdict": "exclude"
    }
   },
@@ -24866,8 +24881,8 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
-  "scope": "full",
+  "refreshed": "2026-12-02",
+  "scope": "enhancement",
   "session": "2025-2026 Regular Session",
   "sponsors": [
    "Rep. Inga Willis (D)",
@@ -24897,7 +24912,7 @@
   "state": "GA",
   "status": "died",
   "status_date": "2025-04-04",
-  "summary": "GA HB928 amends O.C.G.A. 33-24-59.32 to require cost-sharing parity for diagnostic breast examinations and to limit utilization-review disputes over breast ultrasound for dense breast tissue. It has no lung provisions. Breast is uncertain because the text is parity language only. Lung is excluded.",
+  "summary": "GA HB928 revises Code Section 33-24-59.32. Subsection (b) is conditional parity language on cost-sharing for diagnostic breast examinations. The bill's actual change is subsection (c), which stops insurers from disputing a physician's dense-breast ultrasound necessity determination through utilization review. It does not address lung screening.",
   "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/239274",
   "title": "Insurance; utilization review by an insurer shall not be required in the instance in which a physician has determined the existence of dense breast tissue and the medical necessity of a breast ultrasound; provide"
  },
@@ -24962,7 +24977,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "119th Congress",
   "sponsors": [
@@ -25266,7 +25281,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025 Regular Session",
   "sponsors": [
@@ -25566,7 +25581,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "119th Congress",
   "sponsors": [
@@ -25916,7 +25931,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "119th Congress",
   "sponsors": [
@@ -26055,7 +26070,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "136th General Assembly",
   "sponsors": [
@@ -26730,7 +26745,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -27315,7 +27330,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -27594,7 +27609,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "103rd Legislature",
   "sponsors": [
@@ -27834,7 +27849,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "119th Congress",
   "sponsors": [
@@ -28202,7 +28217,7 @@
     "evidence": [
      "\"Diagnostic breast examination\", any medically necessary and appropriate examination of the breast, including such an examination using diagnostic mammography, contrast enhanced mammography, breast magnetic resonance imaging, or breast ultrasound, that is: (a) Used to evaluate an abnormality seen or suspected from a screening examination for breast cancer",
      "that provide coverage for diagnostic breast examinations, coverage for supplemental breast examinations, coverage required under section 376.782, or any combination of such coverages shall not impose any cost-sharing requirements with respect to any such coverage.",
-     "If, under federal law, application of the requirement under subsection 2 of this section would result in health savings account ineligibility under Section 223 of the Internal Revenue Code, the requirement under subsection 2 of this section shall apply to health savings account-qualified high deductible health plans with respect to the deductible"
+     "If, under federal law, application of the requirement under subsection 2 of this section would result in health savings account ineligibility under Section 223 of the Internal Revenue Code"
     ],
     "modalities": [
      "diagnostic mammography",
@@ -28211,15 +28226,15 @@
      "ultrasound"
     ],
     "prior_auth_prohibited": false,
-    "reason": "Section 376.1183 defines diagnostic breast examination as follow-up imaging and bars all cost-sharing for it. However, the bar applies only to plans that already 'provide coverage' for these exams, so the text never explicitly mandates coverage. A reviewer should decide whether this conditional structure qualifies. The HSA/high-deductible exception does not defeat inclusion. The same section also covers supplemental exams and section 376.782 coverage.",
-    "verdict": "uncertain"
+    "reason": "Section 376.1183 defines diagnostic breast examination as imaging used to evaluate an abnormality seen or suspected from screening. It bars cost-sharing for plans that cover such examinations. The wording is conditional, with no standalone 'shall cover' clause. The section appears to be existing law that the bill amends (supplemental definition and possibly added modalities), so scope is strengthens_existing_law. An HSA/HDHP exception applies only where needed to keep HSA eligibility under Section 223.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The supplied excerpt does not mention lung cancer screening or follow-up imaging.",
+    "reason": "The excerpt contains no provisions on lung cancer screening or follow-up imaging.",
     "verdict": "exclude"
    }
   },
@@ -28874,8 +28889,8 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
-  "scope": "full",
+  "refreshed": "2026-12-02",
+  "scope": "enhancement",
   "session": "2026 Regular Session",
   "sponsors": [
    "Rep. Tara Peters (R)",
@@ -28905,7 +28920,7 @@
   "state": "MO",
   "status": "enacted",
   "status_date": "2026-07-13",
-  "summary": "The excerpt contains Missouri section 376.1183, which bars cost-sharing for diagnostic breast examinations. It does not address lung cancer screening or follow-up. Breast goes to human review because the text bars cost-sharing but does not explicitly require coverage.",
+  "summary": "The excerpt includes a breast section, RSMo 376.1183, that bars cost-sharing for diagnostic breast examinations. It has nothing on lung cancer screening or follow-up imaging.",
   "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/5868S.08T.pdf",
   "title": "Modifies provisions relating to health care"
  },
@@ -28987,7 +29002,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -29018,7 +29033,7 @@
     "biopsy_covered": false,
     "evidence": [
      "No individual or group accident and health or sickness insurance policy that provides coverage for breast cancer screening, supplemental breast examinations, or diagnostic breast examinations shall impose any cost-sharing requirements on the insured",
-     "\"Diagnostic breast examination\" means a medically necessary and clinically appropriate examination of the breast that is: (1) Used to evaluate an abnormality seen or suspected from a screening examination for breast cancer",
+     "Used to evaluate an abnormality seen or suspected from a screening examination for breast cancer",
      "\"Diagnostic breast examination\" includes an examination using diagnostic mammography, breast magnetic resonance imaging, or breast ultrasound.",
      "\"Cost-sharing requirement\" includes a deductible, a coinsurance, a copayment, and any maximum limitation on the application of the deductible, coinsurance, copayment, or similar out-of-pocket expense."
     ],
@@ -29028,15 +29043,15 @@
      "ultrasound"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill explicitly prohibits cost-sharing (deductible, coinsurance, copayment) for diagnostic breast examinations, which are follow-up imaging for screening abnormalities. The prohibition is conditioned on the plan already providing coverage, with no explicit coverage mandate for diagnostic exams, so a reviewer should decide. The only exception is the HSA/high-deductible health plan carve-out, which does not defeat inclusion.",
-    "verdict": "uncertain"
+    "reason": "The wording is conditional: plans that provide coverage for diagnostic breast examinations (imaging to evaluate an abnormality seen or suspected from screening) may not impose any cost-sharing, with no standalone shall-cover clause. Cost-sharing is defined to include deductible, coinsurance and copayment. The HSA-eligibility exception for high deductible health plans does not defeat inclusion. The bill reaches commercial insurers, mutual benefit societies and HMOs.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill concerns only breast cancer screening and examinations and does not mention lung cancer screening or follow-up.",
+    "reason": "The bill addresses only breast cancer screening and examinations and says nothing about lung cancer screening or follow-up.",
     "verdict": "exclude"
    }
   },
@@ -29097,7 +29112,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -29148,7 +29163,7 @@
   "state": "HI",
   "status": "died",
   "status_date": "2025-01-21",
-  "summary": "HB598 bars cost-sharing for breast cancer screening, supplemental breast examinations and diagnostic breast examinations in individual, group, and HMO plans. The prohibition applies only to plans that already provide coverage, so it is unclear whether the bill itself mandates coverage. It does not address lung cancer.",
+  "summary": "Hawaii HB598 adds new sections to chapters 431, 432 and 432D barring cost-sharing for breast cancer screening, supplemental breast examinations and diagnostic breast examinations under plans that cover them, with an HSA/HDHP exception. It does not address lung cancer.",
   "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB598_.HTM",
   "title": "Relating To Health."
  },
@@ -29159,11 +29174,10 @@
    "breast": {
     "biopsy_covered": false,
     "evidence": [
+     "\"Breast examination\" includes any: 1. Mammogram; 2. Diagnostic breast examination; and 3. Supplemental breast examination;",
      "\"Diagnostic breast examination\" means a medically necessary and appropriate examination of the breast that is used to evaluate an abnormality seen or suspected from, or detected by, a screening examination for breast cancer or another means of examination.",
-     "\"examination of the breast\" includes but is not limited to an examination using diagnostic mammography, breast magnetic resonance imaging, or breast ultrasound",
-     "\"Breast examination\" includes any: 1. Mammogram; 2. Diagnostic breast examination; and 3. Supplemental breast examination",
-     "Shall not impose any cost-sharing requirements for any breast examination that is covered under the policy, plan, certificate, or contract",
-     "Mammograms for any insured, regardless of age, who has been diagnosed with breast disease upon referral by a health care practitioner",
+     "\"examination of the breast\" includes but is not limited to an examination using diagnostic mammography, breast magnetic resonance imaging, or breast ultrasound;",
+     "Shall not impose any cost-sharing requirements for any breast examination that is covered under the policy, plan, certificate, or contract;",
      "If the application of any requirement of this section would be the sole cause of a health insurance policy's, plan's, certificate's, or contract's failure to qualify as a Health Savings Account-qualified High Deductible Health Plan"
     ],
     "modalities": [
@@ -29172,15 +29186,15 @@
      "ultrasound"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill defines 'diagnostic breast examination' (imaging to evaluate an abnormality seen or suspected from screening, including diagnostic mammography, MRI and ultrasound) and bars all cost-sharing for 'any breast examination' that is covered. It does not clearly mandate coverage of diagnostic exams. The only explicit mandate is for mammograms for insureds diagnosed with breast disease, and only for policies that cover mastectomy. The ban applies only to exams the plan covers, and federal-law coverage requirements are incorporated through (2)(c). The HSA-qualified HDHP exception does not defeat inclusion. The new Section 2 covers supplemental screening only, with no cost-sharing, and is not follow-up imaging. A reviewer should decide whether the cost-sharing ban plus the mammogram mandate for diagnosed disease meets the criteria.",
-    "verdict": "uncertain"
+    "reason": "The bill defines 'breast examination' to include 'diagnostic breast examination' (imaging used to evaluate an abnormality seen or suspected from screening) and bars all cost-sharing for any covered breast examination. The wording is conditional ('that is covered under the policy') with no standalone 'shall cover' clause for diagnostic exams. The HSA-qualified HDHP exception (subsection 4) does not defeat inclusion. The new Section 2 supplemental-screening mandate is not itself follow-up imaging.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill addresses only breast examinations and does not mention lung cancer screening or follow-up imaging.",
+    "reason": "The bill concerns only breast examinations and does not mention lung cancer screening or follow-up.",
     "verdict": "exclude"
    }
   },
@@ -29232,7 +29246,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -29251,7 +29265,7 @@
   "state": "KY",
   "status": "died",
   "status_date": "2026-01-07",
-  "summary": "KY HB135 amends KRS 304.17-316 and adds a new section on breast screening. It is breast-only and says nothing about lung cancer. The breast provisions need human review because the coverage mandate for diagnostic exams is conditional, while the cost-sharing ban plainly reaches them.",
+  "summary": "KY HB135 amends KRS 304.17-316 so that no cost-sharing applies to any covered breast examination, a term defined to include diagnostic breast examinations. It also adds a separate supplemental-screening mandate. It does not address lung cancer.",
   "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb135/orig_bill.pdf",
   "title": "AN ACT relating to coverage for breast examinations."
  },
@@ -29263,8 +29277,7 @@
     "biopsy_covered": false,
     "evidence": [
      "\"Diagnostic breast examinations\" means a medically necessary and appropriate examination of the breast, including an examination using diagnostic mammography, breast magnetic resonance imaging, or breast ultrasound, that is: (i) Used to evaluate an abnormality seen or suspected from a screening examination for breast cancer",
-     "In the case that a group health plan, or a health insurance issuer offering group or individual health insurance coverage, that provides benefits with respect to screening, supplemental and diagnostic breast examinations furnished to an individual enrolled under such plan or such coverage, the plan or coverage shall not impose any cost-sharing requirements.",
-     "\"Cost-sharing requirements\" means a deductible, coinsurance, copayment and any maximum limitation on the application of such a deductible, coinsurance, copayment or similar out-of-pocket expense."
+     "In the case that a group health plan, or a health insurance issuer offering group or individual health insurance coverage, that provides benefits with respect to screening, supplemental and diagnostic breast examinations furnished to an individual enrolled under such plan or such coverage, the plan or coverage shall not impose any cost-sharing requirements."
     ],
     "modalities": [
      "diagnostic mammography",
@@ -29272,15 +29285,15 @@
      "ultrasound"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill defines diagnostic breast examinations as follow-up imaging for abnormalities seen or suspected on screening, and it clearly bans all cost-sharing for them. However, the ban applies only to plans that already provide benefits for these exams, and the bill never explicitly requires coverage. A reviewer should decide whether this conditional, federal-style language counts as a coverage mandate. Supplemental exams are covered alongside diagnostic exams, so that issue does not change the result.",
-    "verdict": "uncertain"
+    "reason": "The wording is conditional: it bans all cost-sharing for diagnostic breast examinations (diagnostic mammography, MRI, ultrasound used to evaluate an abnormality seen or suspected from screening) when the plan provides benefits for them, with no standalone 'shall cover' clause. Cost-sharing is broadly defined to include deductibles, coinsurance and copayments. It applies to state-regulated commercial plans.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill addresses only breast examinations and says nothing about lung cancer screening or follow-up imaging.",
+    "reason": "The bill concerns only breast examinations and does not mention lung cancer screening or follow-up imaging.",
     "verdict": "exclude"
    }
   },
@@ -29395,7 +29408,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -29446,7 +29459,7 @@
   "state": "RI",
   "status": "died",
   "status_date": "2026-06-10",
-  "summary": "RI S2032 amends four insurance chapters to bar cost-sharing for diagnostic and supplemental breast examinations. It does not address lung cancer screening or follow-up. Breast is sent to review because the coverage trigger is conditional rather than an explicit mandate.",
+  "summary": "RI S2032 adds sections to four insurance chapters (accident and sickness, nonprofit hospital, nonprofit medical, HMO). Plans that provide benefits for screening, supplemental and diagnostic breast examinations may not impose cost-sharing. The bill does not address lung cancer.",
   "text_url": "https://webserver.rilegislature.gov/BillText26/SenateText26/S2032.pdf",
   "title": "Prohibits an insurance company from imposing any cost-sharing requirements for any diagnostic or supplemental breast examinations."
  },
@@ -29601,7 +29614,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -30037,7 +30050,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "Fifty-seventh Legislature - Second Regular Session (2026)",
   "sponsors": [
@@ -30134,7 +30147,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026-2027 Regular Session",
   "sponsors": [
@@ -30259,7 +30272,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "126th General Assembly",
   "sponsors": [
@@ -30287,8 +30300,6 @@
     "evidence": [
      "\"Diagnostic breast examinations\" mean a medically necessary and clinically appropriate breast examination utilizing guidelines established by a professional medical organization, including such examinations using breast MRI, breast ultrasound, or diagnostic mammogram, that is: (A) Used to evaluate an abnormality seen or suspected from a screening examination for breast cancer",
      "In the case that a health benefit policy provides coverage with respect to screening, diagnostic breast examinations, and supplemental breast examinations, such policy shall not impose any cost sharing requirements.",
-     "\"Cost-sharing requirement\" means a deductible, coinsurance, copayment, or similar out-of-pocket expense",
-     "Nothing in this section shall be construed to preclude existing utilization review.",
      "If under federal law application of subsection (b) would result in Health Savings Account ineligibility under Section 223 of the Internal Revenue Code, such cost-sharing requirement shall apply only for Health Savings Account qualified High Deductible Health Plans"
     ],
     "modalities": [
@@ -30297,15 +30308,15 @@
      "MRI"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill explicitly defines diagnostic breast examinations as imaging used to evaluate an abnormality seen or suspected from screening, and it bars all cost-sharing for them. However, the prohibition is conditional (\"In the case that a health benefit policy provides coverage...\"), so it may not itself mandate coverage. A reviewer should decide whether this conditional wording meets the coverage-requirement criterion. The HSA-eligibility exception applies only as needed to preserve HSA eligibility for high-deductible plans and does not defeat inclusion. Existing utilization review is preserved, and the bill does not prohibit prior authorization. Supplemental screening is also covered, but the diagnostic examinations are what drive the verdict.",
-    "verdict": "uncertain"
+    "reason": "The wording is conditional: it bans all cost-sharing for diagnostic breast examinations (imaging used to evaluate an abnormality seen or suspected from screening) if the plan provides coverage, with no standalone 'shall cover' clause. It reaches commercial plans (accident and sickness, group, HMO, hospital/medical/health service corporations, health care corporations) and the PEIA. The HSA-eligibility exception limits cost-sharing relief only as needed for HDHP/HSA compliance and does not defeat inclusion. Existing utilization review is preserved, so prior authorization is not prohibited.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill addresses only breast examinations and does not mention lung cancer screening or follow-up imaging.",
+    "reason": "The bill addresses only breast examinations and says nothing about lung cancer screening or follow-up imaging.",
     "verdict": "exclude"
    }
   },
@@ -30384,7 +30395,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -30399,7 +30410,7 @@
   "state": "WV",
   "status": "died",
   "status_date": "2026-01-20",
-  "summary": "WV SB518 adds identical sections to the public employees insurance, accident and sickness, group, hospital/medical service corporation, health care corporation, and HMO statutes. It bars cost-sharing for screening, diagnostic and supplemental breast examinations, but only where a policy already provides that coverage. It says nothing about lung cancer.",
+  "summary": "WV SB518 adds identical sections to the public employees insurance act and the commercial insurance articles. Where a plan covers screening, diagnostic breast examinations and supplemental breast examinations, it may not impose cost-sharing, with an HSA/HDHP exception. The bill does not address lung cancer.",
   "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb518%20intr.htm&yr=2026&sesstype=RS&i=518",
   "title": "Relating to cost-sharing requirements for breast examinations"
  },
@@ -30411,9 +30422,8 @@
     "biopsy_covered": false,
     "evidence": [
      "A health benefit plan that pays for, purchases, or furnishes health care services to individuals who reside in this state, and which provides coverage for a supplemental breast examination or a diagnostic breast examination, may not impose any cost-sharing requirement on an enrollee for a supplemental breast examination or diagnostic breast examination.",
-     "Evaluate an abnormality seen or suspected from a screening examination for breast cancer",
-     "A deductible, copayment, coinsurance, or similar expense borne by the insured for a covered benefit under a health benefit plan.",
-     "to require that health benefit plans offered in this state which pay or reimburse for breast examinations, including mammography, provide the coverage without imposing a deductible, copayment, or coinsurance charge on the beneficiary."
+     "Evaluate an abnormality seen or suspected from a screening examination for breast cancer; or",
+     "contrast-enhanced mammography, diagnostic mammography, breast magnetic resonance imaging, breast ultrasound, or molecular breast imaging"
     ],
     "modalities": [
      "diagnostic mammography",
@@ -30423,8 +30433,8 @@
      "molecular breast imaging"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill explicitly prohibits cost-sharing for diagnostic breast examinations (follow-up imaging), but the operative text applies only to plans that already provide coverage ('which provides coverage for...'), so it is unclear whether it is an explicit coverage mandate. The title and preamble describe plans that 'pay or reimburse' for breast exams as required to provide the coverage without cost-sharing. A reviewer should decide whether this conditional language meets the coverage-requirement criterion. Applies to commercial group and individual plans.",
-    "verdict": "uncertain"
+    "reason": "Conditional wording: the bill bans any cost-sharing for diagnostic breast examinations (imaging evaluating an abnormality seen or suspected from screening) if the plan provides coverage for them, with no standalone 'shall cover' clause. The title and purpose language also say plans that pay for breast examinations must provide coverage without a deductible, copayment, or coinsurance.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
@@ -30663,7 +30673,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -30678,7 +30688,7 @@
   "state": "AL",
   "status": "died",
   "status_date": "2026-02-11",
-  "summary": "AL SB177 bars cost-sharing for diagnostic breast examinations, defined as imaging used to evaluate an abnormality seen or suspected on screening, and for supplemental breast exams. The bill does not address lung cancer screening. The breast prohibition applies only to plans that already cover these exams, so the bill does not itself clearly mandate coverage. I sent it to human review.",
+  "summary": "AL SB177 bars cost-sharing for supplemental and diagnostic breast examinations when a health benefit plan provides coverage for them. It defines diagnostic breast examination to cover imaging used to evaluate an abnormality seen or suspected from screening. It does not address lung cancer screening.",
   "text_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB177-eng.pdf",
   "title": "Health; to require that coverage for breast cancer screening be provided without charging an insured a deductible or copayment"
  },
@@ -30689,9 +30699,9 @@
    "breast": {
     "biopsy_covered": false,
     "evidence": [
-     "DIAGNOSTIC BREAST EXAMINATION. A medically necessary and appropriate examination of the breast that includes, but is not limited to, contrast-enhanced mammography, diagnostic mammography, breast magnetic resonance imaging, breast ultrasound, or molecular breast imaging that is used to: a. Evaluate an abnormality seen or suspected from a screening examination for breast cancer",
      "A health benefit plan that pays for, purchases, or furnishes health care services to individuals who reside in this state, and which provides coverage for a supplemental breast examination or a diagnostic breast examination, may not impose any cost-sharing requirement on an enrollee for a supplemental breast examination or diagnostic breast examination.",
-     "to require that health benefit plans offered in this state which pay or reimburse for breast examinations, including mammography, provide the coverage without imposing a deductible, copayment, or coinsurance charge on the beneficiary."
+     "Evaluate an abnormality seen or suspected from a screening examination for breast cancer; or",
+     "A deductible, copayment, coinsurance, or similar expense borne by the insured for a covered benefit under a health benefit plan."
     ],
     "modalities": [
      "diagnostic mammography",
@@ -30701,15 +30711,15 @@
      "molecular breast imaging"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill defines diagnostic breast examination as follow-up imaging for an abnormality and bars all cost-sharing for it. However, the bar is conditioned on the plan already providing coverage, so there is no standalone coverage mandate. The title and purpose clause frame it as requiring coverage without cost-sharing. A reviewer should decide whether this conditional prohibition satisfies the 'requires coverage' element.",
-    "verdict": "uncertain"
+    "reason": "The wording is conditional: plans that provide coverage for a diagnostic breast examination may not impose any cost-sharing (deductible, copayment, coinsurance). Diagnostic breast examination is defined as imaging to evaluate an abnormality seen or suspected from screening. There is no standalone 'shall cover' clause, but conditional wording counts as include under the criteria.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill addresses only breast examinations and says nothing about lung cancer screening or follow-up imaging.",
+    "reason": "The bill concerns only breast examinations and does not mention lung cancer screening or follow-up.",
     "verdict": "exclude"
    }
   },
@@ -31049,7 +31059,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -31064,7 +31074,7 @@
   "state": "AL",
   "status": "enacted",
   "status_date": "2026-03-05",
-  "summary": "Alabama HB300 (enrolled) bars cost-sharing for diagnostic and supplemental breast examinations. It does not address lung cancer. For breast, the cost-sharing ban applies only to plans that already cover these exams, and the bill never itself requires that coverage, so it goes to human review.",
+  "summary": "Alabama HB300 (enrolled) bars cost-sharing for diagnostic and supplemental breast examinations when a health benefit plan provides coverage for them. It does not address lung cancer screening.",
   "text_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB300-enr.pdf",
   "title": "Health; to require that coverage for breast cancer screening be provided without charging an insurance deductible or copayment to a beneficiary"
  },
@@ -31084,15 +31094,15 @@
      "ultrasound"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill defines diagnostic breast examinations as imaging used to evaluate an abnormality seen or suspected from screening, and it explicitly bars all cost-sharing for them. The ban is conditional, though: it applies to plans that 'provide benefits with respect to' these exams, and no standalone coverage requirement appears. A reviewer should decide whether this conditional wording counts as a coverage mandate. Supplemental screening is also covered, but the diagnostic exams make the bill relevant regardless.",
-    "verdict": "uncertain"
+    "reason": "The bill defines diagnostic breast examinations as imaging used to evaluate an abnormality seen or suspected from screening, and bars any cost-sharing for them. The wording is conditional: it applies when a plan provides benefits for screening, supplemental and diagnostic exams, with no standalone 'shall cover' clause. It applies to commercial plans under chapters 27-18, 27-19, 27-20 and 27-41.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill concerns only breast examinations and does not mention lung cancer screening or follow-up imaging.",
+    "reason": "The bill concerns only breast examinations and does not mention lung cancer screening or follow-up.",
     "verdict": "exclude"
    }
   },
@@ -31144,7 +31154,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -31195,7 +31205,7 @@
   "state": "RI",
   "status": "died",
   "status_date": "2026-01-23",
-  "summary": "RI H7276 bars cost-sharing for screening, supplemental and diagnostic breast examinations in group and individual health plans, HMOs and nonprofit service corporations. It does not address lung cancer screening or follow-up.",
+  "summary": "RI H7276 bars cost-sharing for screening, supplemental and diagnostic breast examinations (diagnostic mammography, MRI, ultrasound) in group and individual commercial plans, using conditional wording. It does not address lung cancer screening.",
   "text_url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7276.pdf",
   "title": "Prohibits an insurance company from imposing any cost-sharing requirements for any diagnostic or supplemental breast examinations."
  },
@@ -31207,9 +31217,9 @@
     "biopsy_covered": false,
     "evidence": [
      "No individual or group accident and health or sickness insurance policy that provides coverage for breast cancer screening, supplemental breast examinations, or diagnostic breast examinations shall impose any cost-sharing requirements on the insured",
-     "\"Diagnostic breast examination\" means a medically necessary and appropriate, in accordance with National Comprehensive Cancer Network Guidelines, examination of the breast that is: (1) Used to evaluate an abnormality seen or suspected from a screening examination for breast cancer",
-     "\"Cost-sharing requirement\" includes a deductible, a coinsurance, a copayment, and any maximum limitation on the application of the deductible, coinsurance, copayment, or similar out-of-pocket expense.",
-     "except to the extent that coverage of particular services without cost-sharing would disqualify an individual covered under a high deductible health plan from being considered an eligible individual pursuant to section 223 of the Internal Revenue Code of 1986"
+     "Used to evaluate an abnormality seen or suspected from a screening examination for breast cancer",
+     "\"Diagnostic breast examination\" includes an examination using contrast-enhanced mammography, diagnostic mammography, breast magnetic resonance imaging, breast ultrasound, or molecular breast imaging.",
+     "except to the extent that coverage of particular services without cost-sharing would disqualify an individual covered under a high deductible health plan from being considered an eligible individual"
     ],
     "modalities": [
      "diagnostic mammography",
@@ -31219,15 +31229,15 @@
      "molecular breast imaging"
     ],
     "prior_auth_prohibited": false,
-    "reason": "The bill defines 'diagnostic breast examination' as imaging that evaluates an abnormality seen or suspected from screening, and it prohibits all cost-sharing (deductible, coinsurance, copayment) for it. The prohibition applies only to policies that 'provide coverage' for these exams, and no text expressly requires that diagnostic exams be covered. A reviewer should decide whether this conditional wording meets the 'requires coverage' criterion. The HDHP/HSA-eligibility exception does not defeat inclusion, and Sections 4-5 carve the new section out of the existing coinsurance provisions for mammography.",
-    "verdict": "uncertain"
+    "reason": "Conditional wording: the bill bans all cost-sharing (deductible, coinsurance, copayment) for diagnostic breast examinations, defined as imaging used to evaluate an abnormality seen or suspected from screening, whenever the plan provides coverage for them, with no standalone 'shall cover' clause. Applies to commercial insurers, mutual benefit societies and HMOs. The only exception is the minimum cost-sharing needed to preserve HDHP/HSA eligibility under IRC section 223.",
+    "verdict": "include"
    },
    "lung": {
     "biopsy_covered": false,
     "evidence": [],
     "modalities": [],
     "prior_auth_prohibited": false,
-    "reason": "The bill addresses only breast cancer screening and examinations and does not mention lung cancer screening or follow-up.",
+    "reason": "The bill concerns only breast cancer examinations and does not mention lung cancer screening or follow-up.",
     "verdict": "exclude"
    }
   },
@@ -31279,7 +31289,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-12",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -31350,7 +31360,7 @@
   "state": "HI",
   "status": "died",
   "status_date": "2026-01-28",
-  "summary": "HB2366 (Hawaii, 2026) bars cost-sharing for breast cancer screening, supplemental breast examinations and diagnostic breast examinations in commercial insurance, mutual benefit society and HMO plans. It does not mention lung cancer. The breast verdict is uncertain because the text conditions the cost-sharing ban on plans that already provide coverage rather than expressly mandating coverage of diagnostic exams.",
+  "summary": "HB2366 adds sections to HRS chapters 431, 432 and 432D prohibiting cost-sharing for breast cancer screening, supplemental breast examinations and diagnostic breast examinations when a plan covers them. The wording is conditional. It carves out an HSA-eligibility exception for high deductible health plans. It does not address lung cancer screening.",
   "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2366_.HTM",
   "title": "Relating To Health."
  },
@@ -31416,7 +31426,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026-2027 Regular Session",
   "sponsors": [
@@ -31547,7 +31557,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -31579,7 +31589,10 @@
      "Coverage as described by subsection (a) shall be provided at no cost to the insured and shall not be applied to an annual or lifetime maximum benefit."
     ],
     "modalities": [
-     "diagnostic mammography"
+     "diagnostic mammography",
+     "ultrasound",
+     "MRI",
+     "molecular breast imaging"
     ],
     "prior_auth_prohibited": false,
     "reason": "The section requires coverage of a diagnostic mammogram, defined as evaluating an abnormality seen or suspected on a screening mammogram. It bars deductible, coinsurance, copayment or other cost-sharing, and (a-5) requires coverage at no cost to the insured. The only exception is for cost-sharing needed to keep a high-deductible health plan HSA-eligible, which does not defeat inclusion. The text is shown without strike/underline markup, so it is not clear which language is new. The bill is a mammogram coverage amendment, not a revisory restatement, so I judged the text as written. Ultrasound and MRI appear only as supplemental screening for dense tissue or medical necessity, so they are not counted as follow-up modalities.",
@@ -32506,7 +32519,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "104th General Assembly",
   "sponsors": [
@@ -32677,7 +32690,7 @@
   "state": "IL",
   "status": "enacted",
   "status_date": "2026-08-07",
-  "summary": "IL HB5001 amends Insurance Code Sec. 356g (mammogram coverage). It requires coverage of diagnostic mammograms with no cost-sharing, subject to an HSA exception. Nothing in the text addresses lung cancer screening.",
+  "summary": "HB5001 amends Illinois Insurance Code Section 356g. Its actual changes add molecular breast imaging and expand provider types for supplemental dense-breast screening. The existing diagnostic mammogram coverage and no-cost-sharing sentence are reprinted from prior law. The bill has no lung cancer screening follow-up provisions. Breast: exclude. Lung: exclude.",
   "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207767&DocName=10400HB5001enr&DocNum=5001&DocTypeID=HB&LegID=166421&GAID=18&SessionID=114&SpecSess=&Session=",
   "title": "INS-MAMMOGRAM COVERAGE"
  },
@@ -32982,7 +32995,7 @@
   "organs": [
    "lung"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -33069,7 +33082,7 @@
   "organs": [
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -33194,7 +33207,7 @@
   "organs": [
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -33318,7 +33331,7 @@
   "organs": [
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2026 Regular Session",
   "sponsors": [
@@ -33453,7 +33466,7 @@
    "breast",
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "94th Legislature 2025-2026",
   "sponsors": [
@@ -33575,7 +33588,7 @@
    "breast",
    "lung"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "94th Legislature 2025-2026",
   "sponsors": [
@@ -33712,7 +33725,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2025-2026 Session",
   "sponsors": [
@@ -33944,7 +33957,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "partial",
   "session": "119th Congress",
   "sponsors": [
@@ -34035,7 +34048,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "103rd Legislature",
   "sponsors": [
@@ -34144,7 +34157,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "90th Legislature Regular Session",
   "sponsors": [
@@ -34232,7 +34245,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "enhancement",
   "session": "90th Legislature Regular Session",
   "sponsors": [
@@ -34315,7 +34328,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "enhancement",
   "session": "90th Legislature Regular Session",
   "sponsors": [
@@ -34396,7 +34409,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-02",
   "scope": "enhancement",
   "session": "90th Legislature Regular Session",
   "sponsors": [
@@ -34563,7 +34576,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-11-13",
+  "refreshed": "2026-12-02",
   "scope": "full",
   "session": "2015-2016 General Assembly",
   "sponsors": [
