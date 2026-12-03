@@ -2745,7 +2745,7 @@
   "outcome": "not_enacted"
  },
  "1906249": {
-  "change_hash": "fc480c5add0ac89979637009c6614ea7",
+  "change_hash": "1bc19187466b3b4bbe78aaf5999d900b",
   "doc_id": 3448631,
   "outcome": "keyword_filter"
  },
@@ -3260,7 +3260,7 @@
   "outcome": "ai_excluded"
  },
  "2027021": {
-  "change_hash": "eb52d7bbc617b76d515746a3fec0656d",
+  "change_hash": "87dc2e81dabbdb095eadc5a7384289a6",
   "doc_id": 3259757,
   "outcome": "queued"
  },
