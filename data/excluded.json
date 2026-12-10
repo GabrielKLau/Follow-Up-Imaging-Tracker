@@ -4165,6 +4165,20 @@
   "summary": "Excerpt of Nevada SB75 (2023 insurance revision). The breast-imaging provisions (NRS 689A.0405, 689B.0374, 689C.1674, 695A.1855, 695B.1912, 695C.1735, 695G.1713) reprint existing law requiring coverage of diagnostic breast imaging and barring cost-sharing for it. The bracketed changes shown delete definitions and relocate them, so the bill's actual amendment does not add or change follow-up imaging coverage. Breast is excluded as restating existing law. No lung cancer screening follow-up provisions appear in the excerpt, so lung is excluded.",
   "title": "Revises provisions relating to insurance. (BDR 57-184)"
  },
+ "2166830": {
+  "bill_id": 2166830,
+  "checked": "2026-12-10",
+  "legiscan_url": "https://legiscan.com/WA/bill/HB1020/2027",
+  "model": "claude-haiku-5-5",
+  "number": "HB1020",
+  "official_url": "https://app.leg.wa.gov/billsummary?BillNumber=1020&Year=2027&Initiative=false",
+  "reason": "breast: Bill only changes the title physician assistant to physician associate in mammography coverage provisions, which do not address follow-up imaging and reprint existing law; restates existing law.; lung: Excerpt contains no lung cancer screening or follow-up provisions; the bill is a title change.",
+  "session": "2027-2028 Regular Session",
+  "stage": "ai_excluded",
+  "state": "WA",
+  "summary": "HB1020 is a bill changing the legal title of physician assistants to physician associates. The excerpt shows conforming title changes across Washington statutes, including references to screening and diagnostic mammography and prostate cancer screening coverage. The excerpt contains no requirement that insurers cover follow-up diagnostic imaging after an abnormal breast or lung screening finding, and no prohibition of cost-sharing for such imaging. The mammography sections are reprinted with only title substitutions and the cost-sharing language is existing law, so the bill does not change follow-up imaging coverage. Breast and lung are both excluded.",
+  "title": "Changing the legal title for physician assistants to physician associates."
+ },
  "229610": {
   "bill_id": 229610,
   "checked": "2026-11-13",
