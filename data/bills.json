@@ -18245,7 +18245,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "126th General Assembly",
   "sponsors": [
@@ -23436,7 +23436,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "2025-2026 Session",
   "sponsors": [
@@ -24484,7 +24484,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "enhancement",
   "session": "34th Legislature",
   "sponsors": [
@@ -24588,7 +24588,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "2025-2026 Session",
   "sponsors": [
@@ -24977,7 +24977,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "119th Congress",
   "sponsors": [
@@ -25506,7 +25506,7 @@
  },
  "2027021": {
   "bill_id": 2027021,
-  "change_hash": "87dc2e81dabbdb095eadc5a7384289a6",
+  "change_hash": "4e11d92ae67c05cc1d6db0b7ef5f9d11",
   "classification": {
    "breast": {
     "biopsy_covered": false,
@@ -25580,6 +25580,33 @@
     "major": false,
     "text": "Sponsor added: Rep. Emilia Sykes (D)",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3037/all-info"
+   },
+   {
+    "chamber": "",
+    "date": "2026-12-11",
+    "id": "2027021-s-11201",
+    "kind": "sponsor",
+    "major": false,
+    "text": "Sponsor added: Rep. Terri Sewell (D)",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3037/all-info"
+   },
+   {
+    "chamber": "",
+    "date": "2026-12-11",
+    "id": "2027021-s-18316",
+    "kind": "sponsor",
+    "major": false,
+    "text": "Sponsor added: Rep. Raja Krishnamoorthi (D)",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3037/all-info"
+   },
+   {
+    "chamber": "",
+    "date": "2026-12-11",
+    "id": "2027021-s-20054",
+    "kind": "sponsor",
+    "major": false,
+    "text": "Sponsor added: Rep. Sharice Davids (D)",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3037/all-info"
    }
   ],
   "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
@@ -25590,7 +25617,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "119th Congress",
   "sponsors": [
@@ -25663,7 +25690,10 @@
    "Rep. Josh Riley (D)",
    "Rep. Julia Brownley (D)",
    "Rep. Carol Miller (R)",
-   "Rep. Emilia Sykes (D)"
+   "Rep. Emilia Sykes (D)",
+   "Rep. Terri Sewell (D)",
+   "Rep. Sharice Davids (D)",
+   "Rep. Raja Krishnamoorthi (D)"
   ],
   "sponsors_raw": [
    {
@@ -25875,6 +25905,15 @@
    },
    {
     "people_id": 24061
+   },
+   {
+    "people_id": 11201
+   },
+   {
+    "people_id": 20054
+   },
+   {
+    "people_id": 18316
    }
   ],
   "stage": "Referred to committee",
@@ -25944,7 +25983,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "119th Congress",
   "sponsors": [
@@ -26083,7 +26122,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "136th General Assembly",
   "sponsors": [
@@ -27622,7 +27661,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "103rd Legislature",
   "sponsors": [
@@ -27862,7 +27901,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "119th Congress",
   "sponsors": [
@@ -29627,7 +29666,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -30160,7 +30199,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "2026-2027 Regular Session",
   "sponsors": [
@@ -30285,7 +30324,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "126th General Assembly",
   "sponsors": [
@@ -31439,7 +31478,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "2026-2027 Regular Session",
   "sponsors": [
@@ -33008,7 +33047,7 @@
   "organs": [
    "lung"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "2025-2026 Regular Session",
   "sponsors": [
@@ -33738,7 +33777,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "2025-2026 Session",
   "sponsors": [
@@ -33970,7 +34009,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "partial",
   "session": "119th Congress",
   "sponsors": [
@@ -34061,7 +34100,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "103rd Legislature",
   "sponsors": [
@@ -34170,7 +34209,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "full",
   "session": "90th Legislature Regular Session",
   "sponsors": [
@@ -34258,7 +34297,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "enhancement",
   "session": "90th Legislature Regular Session",
   "sponsors": [
@@ -34341,7 +34380,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "enhancement",
   "session": "90th Legislature Regular Session",
   "sponsors": [
@@ -34422,7 +34461,7 @@
   "organs": [
    "breast"
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "scope": "enhancement",
   "session": "90th Legislature Regular Session",
   "sponsors": [

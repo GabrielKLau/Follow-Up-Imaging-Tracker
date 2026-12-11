@@ -4179,6 +4179,20 @@
   "summary": "HB1020 is a bill changing the legal title of physician assistants to physician associates. The excerpt shows conforming title changes across Washington statutes, including references to screening and diagnostic mammography and prostate cancer screening coverage. The excerpt contains no requirement that insurers cover follow-up diagnostic imaging after an abnormal breast or lung screening finding, and no prohibition of cost-sharing for such imaging. The mammography sections are reprinted with only title substitutions and the cost-sharing language is existing law, so the bill does not change follow-up imaging coverage. Breast and lung are both excluded.",
   "title": "Changing the legal title for physician assistants to physician associates."
  },
+ "2167272": {
+  "bill_id": 2167272,
+  "checked": "2026-12-11",
+  "legiscan_url": "https://legiscan.com/US/bill/HB11244/2025",
+  "model": "claude-haiku-5-5",
+  "number": "HB11244",
+  "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11244/all-info",
+  "reason": "breast: The excerpt contains no insurance coverage mandate for diagnostic breast imaging; the only breast-related provisions are a breast cancer research postage stamp extension and a military clinic's discontinuation of mammography services.; lung: The excerpt contains no provision addressing lung cancer screening follow-up or any insurance coverage mandate for lung imaging.",
+  "session": "119th Congress",
+  "stage": "ai_excluded",
+  "state": "US",
+  "summary": "This is an excerpt of a long defense authorization bill (H.R. 11244). The excerpted passages cover military medical facility service changes (including discontinuing mammography services at one clinic), a breast cancer research postage stamp extension, civilian personnel provisions, and declassification. None requires health insurance coverage of follow-up imaging for breast or lung cancer, and none prohibits cost-sharing for such imaging. Both organs are excluded.",
+  "title": "STOP CSAM Act of 2026 Strengthening Transparency and Obligations to Protect Children Suffering from Abuse and Mistreatment Act of 2026 CHILD Act of 2026 Comprehensive Health and Integrity in Licensing and Documentation Act of 2026 Protecting Americans from Russian Litigation Act of 2026 TREY'S Law Terminating Restrictive Enforcement of Youth Settlements Law Carla Walker Act Tribal Warrant Fairness Act PROTECT Act Preservation of Rights and Ownership of Traditional Emblems, Crests, and Tributes Act Stop Sextortion Act Space Ready Act Chip Security Act Combating Organized Retail Crime Act of 2026 SHADOW Fleet Act of 2026 Sanctioning Harborers And Dodgers Of Western Sanctions Act of 2026 Dismantle SCAMS Act Dismantle Scam Compounds through Accountability and Mobilization against crime Syndicates Act Deter PRC Aggression Against Taiwan Act Strategic Subsea Cables Act of 2026 DETERRENT Act Defending Education Transparency and Ending Rogue Regimes Engaging in Nefarious Transactions Act Connected Vehicle Security Act of 2026 America’s Olympic and Paralympic Games Commemorative Coins Act Water Resources Development Act of 2026 Rotorcraft Operations Transparency and Oversight Reform Act Sam Graves Water Resources Development Act of 2026 Intelligence Authorization Act for Fiscal Year 2027"
+ },
  "229610": {
   "bill_id": 229610,
   "checked": "2026-11-13",
