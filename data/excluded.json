@@ -2157,16 +2157,16 @@
  },
  "1956501": {
   "bill_id": 1956501,
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "legiscan_url": "https://legiscan.com/OH/bill/HB59/2025",
   "model": "claude-haiku-5-5",
   "number": "HB59",
   "official_url": "https://www.legislature.ohio.gov/legislation/136/hb59",
-  "reason": "breast: The excerpt concerns equipment inspection and physicist qualifications for mammography quality assurance, not insurance coverage of follow-up imaging after abnormal screening.; lung: The excerpt addresses radiation equipment, medical physics credentials, and radioactive waste facility inspection, with no coverage mandate for lung cancer follow-up imaging.",
+  "reason": "breast: The excerpt concerns radiation expert qualifications and equipment inspection for mammography quality assurance, not insurance coverage of follow-up breast imaging.; lung: The excerpt concerns radiation oversight and low-level waste facility inspection with no insurance coverage mandate or lung cancer screening follow-up provision.",
   "session": "136th General Assembly",
   "stage": "ai_excluded",
   "state": "OH",
-  "summary": "Excerpt of Ohio Sub. H.B. 59 covering radiation-generating equipment inspection, medical physics qualifications for quality assurance programs (including mammography), and low-level radioactive waste facility oversight. No provision requires insurance coverage of follow-up or diagnostic imaging after an abnormal breast or lung cancer screening, and no cost-sharing prohibition appears in the excerpt. Both organs are excluded.",
+  "summary": "Excerpt of Ohio HB 59 covering radiation-generating equipment oversight, radiation expert qualifications (including mammography quality assurance), and low-level radioactive waste facility inspections. The excerpt contains no insurance coverage mandate, no follow-up imaging coverage, and no cost-sharing prohibition for breast or lung imaging. Mammography references concern equipment-physics qualifications for quality assurance, not patient coverage. Both organs are excluded because the bill does not address follow-up imaging coverage.",
   "title": "Revise and streamline the state's occupational regulations"
  },
  "1957409": {
@@ -2766,6 +2766,20 @@
   "state": "MI",
   "summary": "HB 5199 amends MCL 500.3406d to lower the age for annual breast cancer screening mammography. Its diagnostic-services mandate is expressly subject to deductibles and coinsurance, so it fails the no-cost-sharing requirement. The bill does not address lung cancer at all.",
   "title": "Insurance: health insurers; age eligibility for coverage for annual breast cancer mammography examination; lower. Amends sec. 3406d of 1956 PA 218 (MCL 500.3406d)."
+ },
+ "2052161": {
+  "bill_id": 2052161,
+  "checked": "2026-12-17",
+  "legiscan_url": "https://legiscan.com/OH/bill/SB320/2025",
+  "model": "claude-haiku-5-5",
+  "number": "SB320",
+  "official_url": "https://www.legislature.ohio.gov/legislation/136/sb320",
+  "reason": "breast: Excerpt addresses grant-funded women's health services including breast examinations, not insurance coverage of follow-up diagnostic imaging.; lung: Excerpt contains no provision on lung cancer screening follow-up or insurance coverage of imaging.",
+  "session": "136th General Assembly",
+  "stage": "ai_excluded",
+  "state": "OH",
+  "summary": "Excerpt of Ohio SB 320 (Athletic Trainer Compact and related provisions) covering licensure lists, school registration, and women's health services grants. No provision requires insurance coverage of follow-up diagnostic breast or lung imaging, or prohibits cost-sharing for it. The women's health grant section mentions breast examinations and patient education only as grant-funded services, not as an insurance mandate. Both organs excluded.",
+  "title": "Enter into the Athletic Trainer Compact"
  },
  "2053599": {
   "bill_id": 2053599,
