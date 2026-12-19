@@ -3000,7 +3000,7 @@
   "outcome": "queued"
  },
  "1956501": {
-  "change_hash": "1dd10efb370ddf9c77f653cbaed0f331",
+  "change_hash": "b5f660dbbc8ef215fafb3e9d287a3b3f",
   "doc_id": 3473201,
   "outcome": "ai_excluded"
  },
@@ -3070,7 +3070,7 @@
   "outcome": "queued"
  },
  "1966320": {
-  "change_hash": "d70e36494923dbdfb849e93f2e8e8d45",
+  "change_hash": "f881dee8296a3dea351e49a8df368770",
   "doc_id": 3259417,
   "outcome": "ai_excluded"
  },
@@ -3380,8 +3380,8 @@
   "outcome": "ai_excluded"
  },
  "2052161": {
-  "change_hash": "d359518ea613458754f19cafed505a90",
-  "doc_id": 3473089,
+  "change_hash": "c062212df463af65f0ccf4a5cc25d73f",
+  "doc_id": 3474138,
   "outcome": "ai_excluded"
  },
  "2053599": {

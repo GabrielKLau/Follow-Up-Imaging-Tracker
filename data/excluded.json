@@ -2769,16 +2769,16 @@
  },
  "2052161": {
   "bill_id": 2052161,
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "legiscan_url": "https://legiscan.com/OH/bill/SB320/2025",
   "model": "claude-haiku-5-5",
   "number": "SB320",
   "official_url": "https://www.legislature.ohio.gov/legislation/136/sb320",
-  "reason": "breast: Excerpt addresses grant-funded women's health services including breast examinations, not insurance coverage of follow-up diagnostic imaging.; lung: Excerpt contains no provision on lung cancer screening follow-up or insurance coverage of imaging.",
+  "reason": "breast: Excerpt addresses athletic trainer compact, school registration, and state grants for women's health services; no insurance coverage mandate for follow-up breast imaging.; lung: Excerpt contains no insurance coverage mandate for follow-up lung imaging or services after lung cancer screening.",
   "session": "136th General Assembly",
   "stage": "ai_excluded",
   "state": "OH",
-  "summary": "Excerpt of Ohio SB 320 (Athletic Trainer Compact and related provisions) covering licensure lists, school registration, and women's health services grants. No provision requires insurance coverage of follow-up diagnostic breast or lung imaging, or prohibits cost-sharing for it. The women's health grant section mentions breast examinations and patient education only as grant-funded services, not as an insurance mandate. Both organs excluded.",
+  "summary": "Excerpt of Ohio Sub. S.B. 320 concerns athletic trainer compact, school registration for licensed professionals, and women's health services grants. It contains no mandate requiring coverage of follow-up diagnostic breast or lung imaging and no prohibition on cost-sharing for such imaging. Breast and lung both excluded.",
   "title": "Enter into the Athletic Trainer Compact"
  },
  "2053599": {
