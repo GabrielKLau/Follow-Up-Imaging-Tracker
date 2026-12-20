@@ -4207,6 +4207,20 @@
   "summary": "This is an excerpt of a long defense authorization bill (H.R. 11244). The excerpted passages cover military medical facility service changes (including discontinuing mammography services at one clinic), a breast cancer research postage stamp extension, civilian personnel provisions, and declassification. None requires health insurance coverage of follow-up imaging for breast or lung cancer, and none prohibits cost-sharing for such imaging. Both organs are excluded.",
   "title": "STOP CSAM Act of 2026 Strengthening Transparency and Obligations to Protect Children Suffering from Abuse and Mistreatment Act of 2026 CHILD Act of 2026 Comprehensive Health and Integrity in Licensing and Documentation Act of 2026 Protecting Americans from Russian Litigation Act of 2026 TREY'S Law Terminating Restrictive Enforcement of Youth Settlements Law Carla Walker Act Tribal Warrant Fairness Act PROTECT Act Preservation of Rights and Ownership of Traditional Emblems, Crests, and Tributes Act Stop Sextortion Act Space Ready Act Chip Security Act Combating Organized Retail Crime Act of 2026 SHADOW Fleet Act of 2026 Sanctioning Harborers And Dodgers Of Western Sanctions Act of 2026 Dismantle SCAMS Act Dismantle Scam Compounds through Accountability and Mobilization against crime Syndicates Act Deter PRC Aggression Against Taiwan Act Strategic Subsea Cables Act of 2026 DETERRENT Act Defending Education Transparency and Ending Rogue Regimes Engaging in Nefarious Transactions Act Connected Vehicle Security Act of 2026 America’s Olympic and Paralympic Games Commemorative Coins Act Water Resources Development Act of 2026 Rotorcraft Operations Transparency and Oversight Reform Act Sam Graves Water Resources Development Act of 2026 Intelligence Authorization Act for Fiscal Year 2027"
  },
+ "2169828": {
+  "bill_id": 2169828,
+  "checked": "2026-12-20",
+  "legiscan_url": "https://legiscan.com/VA/bill/SB900/2027",
+  "model": "claude-haiku-5-5",
+  "number": "SB900",
+  "official_url": "https://lis.virginia.gov/bill-details/20271/SB900",
+  "reason": "breast: Excerpt addresses only screening mammograms for state employees and permits deductibles and coinsurance; no follow-up diagnostic imaging coverage without cost-sharing.; lung: Excerpt contains no lung cancer screening or follow-up imaging coverage provisions.",
+  "session": "2027 Regular Session",
+  "stage": "ai_excluded",
+  "state": "VA",
+  "summary": "Excerpt of Virginia SB900 (Budget Bill) covering cannabis fund and state employee health plan provisions. Breast: the excerpt includes a screening mammogram coverage provision in the state employee plan (§ 2.2-2818 B.1) subject to deductibles and coinsurance no less favorable than physical illness generally; it does not address diagnostic or follow-up breast imaging and does not prohibit cost-sharing for follow-up imaging. Lung: no lung cancer screening or follow-up imaging provisions appear in the excerpt. Both organs excluded.",
+  "title": "Budget Bill."
+ },
  "2170032": {
   "bill_id": 2170032,
   "checked": "2026-12-18",
