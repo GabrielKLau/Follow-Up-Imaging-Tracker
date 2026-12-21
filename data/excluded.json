@@ -2157,16 +2157,16 @@
  },
  "1956501": {
   "bill_id": 1956501,
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "legiscan_url": "https://legiscan.com/OH/bill/HB59/2025",
   "model": "claude-haiku-5-5",
   "number": "HB59",
   "official_url": "https://www.legislature.ohio.gov/legislation/136/hb59",
-  "reason": "breast: The excerpt concerns radiation expert qualifications and equipment inspection for mammography quality assurance, not insurance coverage of follow-up breast imaging.; lung: The excerpt concerns radiation oversight and low-level waste facility inspection with no insurance coverage mandate or lung cancer screening follow-up provision.",
+  "reason": "breast: Excerpt concerns radiation equipment inspection, mammography physicist qualifications and radioactive waste facilities; it does not address insurance coverage of follow-up breast imaging.; lung: Excerpt contains no insurance coverage mandate for follow-up lung imaging after lung cancer screening.",
   "session": "136th General Assembly",
   "stage": "ai_excluded",
   "state": "OH",
-  "summary": "Excerpt of Ohio HB 59 covering radiation-generating equipment oversight, radiation expert qualifications (including mammography quality assurance), and low-level radioactive waste facility inspections. The excerpt contains no insurance coverage mandate, no follow-up imaging coverage, and no cost-sharing prohibition for breast or lung imaging. Mammography references concern equipment-physics qualifications for quality assurance, not patient coverage. Both organs are excluded because the bill does not address follow-up imaging coverage.",
+  "summary": "Ohio Sub. H.B. 59 (136th G.A.) excerpt concerns radiation-generating equipment inspection credentials, certified radiation expert qualifications, low-level radioactive waste facility inspections and complaints. It contains no provision requiring coverage of follow-up breast or lung imaging after abnormal screening, nor any cost-sharing prohibition. Excluded for both breast and lung.",
   "title": "Revise and streamline the state's occupational regulations"
  },
  "1957409": {
@@ -2769,16 +2769,16 @@
  },
  "2052161": {
   "bill_id": 2052161,
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "legiscan_url": "https://legiscan.com/OH/bill/SB320/2025",
   "model": "claude-haiku-5-5",
   "number": "SB320",
   "official_url": "https://www.legislature.ohio.gov/legislation/136/sb320",
-  "reason": "breast: Excerpt addresses athletic trainer compact, school registration, and state grants for women's health services; no insurance coverage mandate for follow-up breast imaging.; lung: Excerpt contains no insurance coverage mandate for follow-up lung imaging or services after lung cancer screening.",
+  "reason": "breast: The excerpt addresses state grants for women's health services, not insurance coverage of follow-up breast imaging; it contains no coverage mandate or cost-sharing prohibition.; lung: The excerpt contains no reference to lung cancer screening or follow-up imaging and no insurance coverage mandate.",
   "session": "136th General Assembly",
   "stage": "ai_excluded",
   "state": "OH",
-  "summary": "Excerpt of Ohio Sub. S.B. 320 concerns athletic trainer compact, school registration for licensed professionals, and women's health services grants. It contains no mandate requiring coverage of follow-up diagnostic breast or lung imaging and no prohibition on cost-sharing for such imaging. Breast and lung both excluded.",
+  "summary": "Excerpt of Ohio Sub. S.B. 320 covers school pupil-services licensure exemptions, a school registration requirement, and state women's health grant rules. It contains no insurance coverage mandate, no follow-up imaging provision, and no cost-sharing prohibition for breast or lung imaging. Both organs are excluded.",
   "title": "Enter into the Athletic Trainer Compact"
  },
  "2053599": {
